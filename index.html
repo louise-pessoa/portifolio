@@ -1,36 +1,236 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Louise Pessoa - Portifólio</title>
-    <link rel="stylesheet" href="styles/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Segurança: só carrega arquivos do próprio site, sem scripts nem fontes de terceiros -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <title>Louise Pessoa | Ciência da Computação</title>
+  <meta name="description" content="Portfólio de Louise Pessoa, estudante de Ciência da Computação na CESAR School (Recife): automação e IA na SEFAZ-PE, cofundadora da MIP, gestão ágil e desenvolvimento full-stack.">
+  <meta name="theme-color" content="#0b2856">
+
+  <!-- Prévia do link no Instagram, LinkedIn e WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Louise Pessoa | Ciência da Computação">
+  <meta property="og:description" content="Automação e IA, gestão ágil e desenvolvimento full-stack. Projetos, experiências e contato.">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:locale:alternate" content="en_US">
+  <!-- Depois do deploy, aponte para uma imagem com o endereço completo do site:
+  <meta property="og:image" content="https://SEU-DOMINIO/assets/og-image.png"> -->
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <!-- Troca de idioma PT/EN. Sem JavaScript, o site aparece em português. -->
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <header>
-        <div class="intro-area">
-            <div class="texto-principal">
-                <h1 class="nomehome">LOUISE PESSOA</h1>
-            </div>
-            <div class="foto-perfil">
-                <img src="imgs/FotoLouiseInicio.jpg" alt="Foto de Louise Pessoa"> </div>
-            </div>
-        <nav>
-            <ul>
-                <li><a href="sobre.html">Sobre mim</a></li>
-                <li><a href="projetos.html">Projetos</a></li>
-                <li><a href="habilidades.html">Habilidades</a></li>
-                <li><a href="contato.html">Contato</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main></main>
-    <footer>
-        <p>&copy; 2025 Louise Pessoa. Todos os direitos reservados.</p>
-    </footer>
-    <div id="toast-bemvindo" class="toast">
-        Bem-vindo(a) ao meu portifólio! 👋
-    </div>
-    <script src="scripts/script.js"></script>
+  <a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
+
+  <header class="topbar">
+    <nav class="topnav" data-i18n-aria="navLabel" aria-label="Seções">
+      <a class="brand" href="#inicio" data-i18n-aria="homeLabel" aria-label="Início">LP<span aria-hidden="true">_</span></a>
+      <ul>
+        <li><a href="#projetos" data-i18n="navProjects">Projetos</a></li>
+        <li><a href="#experiencias" data-i18n="navExp">Experiências</a></li>
+        <li><a href="#contato" data-i18n="navContact">Contato</a></li>
+      </ul>
+      <button class="lang" type="button" id="lang-toggle" aria-label="Read in English" lang="en">EN</button>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <!-- INÍCIO -->
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <!-- Para usar sua foto, troque o bloco .avatar por:
+        <img class="avatar" src="assets/foto.jpg" alt="Foto de Louise Pessoa" width="132" height="132"> -->
+        <div class="avatar" aria-hidden="true">LP</div>
+
+        <p class="kicker"><span class="mono">~/recife-pe</span> <span class="jp" lang="ja" aria-hidden="true">ルイーズ</span></p>
+        <h1>Louise Pessoa <span aria-hidden="true">👾</span></h1>
+        <p class="lead" data-i18n="lead">Estudante de Ciência da Computação na CESAR School. Trabalho com automação e IA, gestão ágil e desenvolvimento full-stack.</p>
+        <p class="belief" data-i18n="belief">Acredito que, com as pessoas e as motivações certas, a tecnologia muda a vida das pessoas para melhor.</p>
+
+        <ul class="cta" data-i18n-aria="mainLinks" aria-label="Links principais">
+          <li><a class="btn btn-primary" href="https://www.linkedin.com/in/louise-pessoa-" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a class="btn" href="https://github.com/louise-pessoa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a class="btn" href="mailto:louisepessoaamds@gmail.com">E-mail</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- AGORA -->
+    <section class="section" id="agora" aria-labelledby="t-agora">
+      <h2 id="t-agora" data-i18n="nowTitle">O que estou fazendo agora</h2>
+      <ul class="now">
+        <li><strong data-i18n="now1t">Estágio na SEFAZ-PE:</strong> <span data-i18n="now1">automação em Python e IA na Diretoria de Benefícios Fiscais.</span></li>
+        <li><strong>MIP:</strong> <span data-i18n="now2">cofundadora de uma startup de gestão de propriedade intelectual.</span></li>
+        <li><strong>SWITAB:</strong> <span data-i18n="now3">lidero a gestão de projetos de um programa de apoio a mulheres na tecnologia.</span></li>
+        <li><strong data-i18n="now4t">Aprendendo:</strong> <span data-i18n="now4">cibersegurança, Java com Spring Boot e japonês.</span></li>
+      </ul>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section" id="projetos" aria-labelledby="t-projetos">
+      <h2 id="t-projetos" data-i18n="projTitle">Projetos</h2>
+      <p class="section-sub" data-i18n="projSub">Do mais recente ao mais antigo.</p>
+
+      <div class="cards">
+        <article class="card">
+          <p class="card-meta mono" data-i18n="p0m">2026 · Teoria da Computação</p>
+          <h3 data-i18n="p0t">Caminhos mínimos: Dijkstra × Bellman-Ford</h3>
+          <p data-i18n="p0">Benchmark reproduzível que compara Dijkstra (com heap) e Bellman-Ford, implementados em Python e C11 nos mesmos grafos, medindo tempo e pico de memória. Fiquei com a apresentação dos resultados ao professor.</p>
+          <ul class="tags"><li>Python</li><li>C11</li><li data-i18n="tagGraphs">Grafos</li></ul>
+          <a class="card-link" href="https://github.com/marilializ/Projeto_TeoriadaComputacao" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono" data-i18n="p1m">2026 · Summer Job CESAR + Prefeitura do Recife</p>
+          <h3>EstuarIA</h3>
+          <p data-i18n="p1">Protótipo de plataforma de inteligência urbana para a Ilha do Recife, que integra dados das secretarias com foco em gestão climática. Feito depois de entrevistas com COP e EMPREL e de uma Lean Inception.</p>
+          <ul class="tags"><li>TypeScript</li><li>React</li><li>Leaflet</li><li>Lovable</li><li>Claude Code</li></ul>
+          <a class="card-link" href="https://github.com/louise-pessoa/EstuarIA" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono" data-i18n="p2m">2026 · Algoritmos e Estruturas de Dados</p>
+          <h3>ReCeitas de Mainha</h3>
+          <p data-i18n="p2">Jogo sobre culinária recifense, com algoritmos de ordenação e estruturas de dados. Fui desenvolvedora back-end, game designer e artista de sprites com IA.</p>
+          <ul class="tags"><li>C</li><li>Raylib</li><li data-i18n="tagGenAI">IA generativa</li></ul>
+          <a class="card-link" href="https://github.com/louise-pessoa/Receitas-de-Mainha" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono">2026 · Edenred</p>
+          <h3>Root</h3>
+          <p data-i18n="p3">Calculadora que compara a sustentabilidade de transações com cartões físicos e digitais, com simulação de cenários e relatórios em PDF. Fui Scrum Master, Project Manager e desenvolvedora back-end.</p>
+          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>React</li><li>PostgreSQL</li></ul>
+          <a class="card-link" href="https://github.com/henriq-az/CalculadoraEdenred" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono" data-i18n="p4m">2026 · Pesquisa</p>
+          <h3>VM ARM64 × x86-64</h3>
+          <p data-i18n="p4">Simulador de MMU que compara as políticas de substituição de páginas FIFO e LRU em ARM64 (macOS) e x86-64 (WSL2).</p>
+          <ul class="tags"><li>C</li><li data-i18n="tagOS">Sistemas Operacionais</li></ul>
+          <a class="card-link" href="https://github.com/louise-pessoa/vm-arm64-x86-comparison" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono">2025 · Jornal do Commercio</p>
+          <h3>Claraboia Corp.</h3>
+          <p data-i18n="p5">Refatoração da versão web mobile do JCPE para aumentar retenção e engajamento. Fui Project Manager, Scrum Master e desenvolvedora back-end.</p>
+          <ul class="tags"><li>Django</li><li>Scrum</li><li>DevOps</li></ul>
+          <a class="card-link" href="https://github.com/henriq-az/claraboiacorp" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono" data-i18n="p6m">2025 · Equipe de 7</p>
+          <h3>Backstage</h3>
+          <p data-i18n="p6">Plataforma para avaliar filmes e séries, com recursos sociais e recomendações. Fui desenvolvedora full-stack e QA.</p>
+          <ul class="tags"><li>Django</li><li>Cypress</li><li>CI/CD</li></ul>
+          <a class="card-link" href="https://github.com/LeoArgente/Backstage" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="card">
+          <p class="card-meta mono" data-i18n="p7m">2025 · Acessibilidade</p>
+          <h3>Busca Silenciosa</h3>
+          <p data-i18n="p7">Uma "cabra-cega" acessível para pessoas com deficiência auditiva: a vibração aumenta conforme o jogador chega perto, no lugar do som. Fui Project Manager e desenvolvedora back-end.</p>
+          <ul class="tags"><li>ESP32</li><li>Arduino</li><li>C++</li></ul>
+          <a class="card-link" href="https://github.com/louise-pessoa/Busca-Silenciosa" target="_blank" rel="noopener noreferrer"><span data-i18n="seeGh">Ver no GitHub</span> <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIÊNCIAS -->
+    <section class="section" id="experiencias" aria-labelledby="t-exp">
+      <h2 id="t-exp" data-i18n="expTitle">Experiências</h2>
+
+      <ol class="timeline">
+        <li>
+          <p class="when mono" data-i18n="e1w">dez 2026 · atual</p>
+          <h3 data-i18n="e1t">Freelancer de QA e Dados</h3>
+          <p data-i18n="e1">Testes de usabilidade, funcionalidade e segurança de plataformas web (heurísticas de IHC, OWASP, LGPD), com relatórios priorizados, e carga de dados em lote.</p>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e2w">set 2026 · atual</p>
+          <h3 data-i18n="e2t">Estagiária na Diretoria de Benefícios Fiscais, SEFAZ-PE</h3>
+          <p data-i18n="e2">Automação em Python da captura dos decretos publicados pela CEPE, comparação com a base da diretoria e geração de PDFs padronizados; extração de editais para PostgreSQL com LLM local.</p>
+          <a class="card-link" href="https://github.com/louise-pessoa/comparacao-bases-cepe-dbf" target="_blank" rel="noopener noreferrer"><span data-i18n="seePipe">Ver o pipeline</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e3w">set 2026 · atual</p>
+          <h3 data-i18n="e3t">Cofundadora, Scrum Master e BI na MIP</h3>
+          <p data-i18n="e3">Startup de gestão de propriedade intelectual em formação no Programa Órbita do CESAR (Turma Zero 2026.2). Cuido das sprints no Linear integrado ao GitHub, numa equipe de 7 pessoas.</p>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e4w">jul 2026 · atual</p>
+          <h3 data-i18n="e4t">Líder de Gerenciamento de Projetos no SWITAB</h3>
+          <p data-i18n="e4">Supporting Women In Technology Across Borders: gestão de projetos e mentoria.</p>
+        </li>
+        <li>
+          <p class="when mono">2026</p>
+          <h3 data-i18n="e5t">Programa Embaixadores Estudantis Google</h3>
+          <p data-i18n="e5">Participei do 1º ciclo do programa no Brasil.</p>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e6w">jul 2026</p>
+          <h3 data-i18n="e6t">Bolsista do Summer Job CESAR + Prefeitura do Recife</h3>
+          <p data-i18n="e6">Criação do EstuarIA, protótipo de camada agêntica que integra dados das secretarias para a Ilha do Recife.</p>
+        </li>
+        <li>
+          <p class="when mono" data-i18n="e7w">ago 2025 · jun 2026</p>
+          <h3 data-i18n="e7t">Monitorias na CESAR School</h3>
+          <p data-i18n="e7">Sistemas Digitais (Arduino, ESP32), Projetos 1 (ideação, pitch, gestão ágil) e Programação Imperativa e Funcional (C).</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section class="section" id="habilidades" aria-labelledby="t-hab">
+      <h2 id="t-hab" data-i18n="skTitle">Habilidades</h2>
+      <div class="skills">
+        <div>
+          <h3 data-i18n="sk1">Linguagens</h3>
+          <ul class="tags"><li>Python</li><li>Java</li><li>C</li><li>C++</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li data-i18n="tagHtml">HTML e CSS</li></ul>
+        </div>
+        <div>
+          <h3 data-i18n="sk2">Back-end e dados</h3>
+          <ul class="tags"><li>Django</li><li>Spring Boot</li><li>REST API</li><li>PostgreSQL</li><li>MySQL</li><li data-i18n="tagLLM">LLMs locais</li><li>Git</li></ul>
+        </div>
+        <div>
+          <h3 data-i18n="sk3">Gestão e qualidade</h3>
+          <ul class="tags"><li>Scrum</li><li>Kanban</li><li>PMBOK</li><li data-i18n="tagHci">IHC</li><li data-i18n="tagQa">QA e testes</li><li>OWASP</li><li>LGPD</li></ul>
+        </div>
+        <div>
+          <h3 data-i18n="sk4">Idiomas</h3>
+          <ul class="tags"><li data-i18n="lang1">Português nativo</li><li data-i18n="lang2">Inglês avançado</li><li data-i18n="lang3">Japonês básico</li></ul>
+        </div>
+      </div>
+
+      <div class="edu">
+        <h3 data-i18n="eduTitle">Formação</h3>
+        <p><strong data-i18n="eduDeg">Bacharelado em Ciência da Computação</strong><span data-i18n="eduTxt">, CESAR School. 4º período concluído, conclusão prevista para dezembro de 2028.</span></p>
+        <p class="muted" data-i18n="courses">Cursos: Introduction to Cybersecurity (Cisco, cursando), Brazil Quantum Camp (CESAR e Eldorado), Imersão Dados com Python (Alura), JavaScript Essentials 1 e Computer Hardware Basics (Cisco), Django Templates e Boas Práticas (Alura).</p>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section contact" id="contato" aria-labelledby="t-contato">
+      <h2 id="t-contato" data-i18n="ctTitle">Vamos conversar?</h2>
+      <p data-i18n="ct">Estou aberta a projetos criativos, inovadores e de impacto. O jeito mais rápido de falar comigo é pelo LinkedIn ou por e-mail.</p>
+      <ul class="cta" data-i18n-aria="ctLabel" aria-label="Contato">
+        <li><a class="btn btn-primary" href="mailto:louisepessoaamds@gmail.com">louisepessoaamds@gmail.com</a></li>
+        <li><a class="btn" href="https://www.linkedin.com/in/louise-pessoa-" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a class="btn" href="https://github.com/louise-pessoa" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><span class="mono">&lt;/&gt;</span> <span data-i18n="footer">feito por Louise Pessoa em Recife · 2026</span></p>
+  </footer>
 </body>
 </html>
