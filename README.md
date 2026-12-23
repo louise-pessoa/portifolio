@@ -1,28 +1,15 @@
-# MEU PORTFÓLIO 💼
+# Portfólio Louise Pessoa
 
-## Páginas 📃
+Site estático de uma página (HTML, CSS e um JavaScript pequeno para o botão PT/EN), sem dependências.
 
-### Início ✨
-Contém meu nome, um menu de navegação com 4 opções de informações sobre meu perfil e uma foto minha.
+- `index.html`: conteúdo
+- `style.css`: visual (azul-marinho e azul-água)
+- `script.js`: traduções em inglês e o botão PT/EN (sem JavaScript, o site aparece em português)
+- `assets/`: favicon e padrão de ondas
 
-![Foto Página Inicial](imgs/PaginaInicial.png)
-_Tela inicial do portfólio._
+Para ver no computador, abra o `index.html` no navegador.
+Deploy: serve em qualquer hospedagem estática (GitHub Pages, Vercel, Netlify), sem build.
+Depois do deploy, preencha a tag `og:image` no `index.html` com o endereço completo de uma imagem de prévia.
 
-### Sobre mim 🙋‍♀️
-Breve descrição sobre quem eu sou e o que me define como estudante e futura profissional de tecnologia.
-
-### Projetos 🏗️
-Lista dos projetos que eu desenvolvi (sozinha ou não) com uma pequena explicação para cada um.
-
-### Habilidades 🏆
-Conhecimentos adquiridos ao longo da minha formação, seja por meio da faculdade ou de maneira autônoma, em ordem cronológica.
-
-### Contato ☎️
-Meios para entrar em contato comigo.
-
-## Tecnologias 💻
-Para o desenvolvimento desse portfólio, utilizei as seguintes tecnologias:
-
-- HTML5
-- JavaScript
-- CSS3
+Para publicar com o GitHub Pages: Settings > Pages > Deploy from a branch > `main` / `(root)`.
+O site fica em `https://louise-pessoa.github.io/portifolio/`.
